@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">LINKGUARD AI</string>
+    <string name="notification_service_label">LinkGuard AI Link Shield</string>
+    <string name="threat_channel_name">Threat Alerts</string>
+    <string name="threat_channel_description">Instant warnings when suspicious or dangerous links are detected in incoming notifications.</string>
+</resources>
